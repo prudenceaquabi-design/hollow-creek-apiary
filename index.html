@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Hollow Creek Apilary</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Karla:wght@400;500;600;700&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="style.css">
+    </head>
+   <body>
+    <header>
+        <div class="logo">Hollow Creek Apilary</div>
+        <nav>
+            <ul id="navMenu">
+                <li><a href="#about">About</a></li>
+                <li><a href="#honey">Our Honey</a></li>
+                <li><a href="#visit">Visit Us</a></li>
+            </ul>
+        </nav>
+       <button id="navToggle">☰</button>
+    </header>
+
+    <section class="hero">
+      <span class="hero-eyebrow">est. 2018, family-run</span>
+      <h1>Tending bees, bottling sunlight.</h1>
+      <p>Six hives tucked into the hills above Hollow Creek, raised slow and treated gently — small-batch honey the way it used to be made.</p>
+      <div class="comb">
+        <div class="hex"></div>
+        <div class="hex"></div>
+        <div class="hex"></div>
+        <div class="hex"></div>
+        <div class="hex"></div>
+        <div class="hex"></div>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2>About Us</h2>
+      <img src="images/stockcake.jpg" alt="Beekeeper tending hives at Hollow Creek Apiary">
+      <p>Hollow Creek started with one hive in a backyard and a curiosity about where honey actually comes from. Eight years later, we tend six hives.</p>
+      <div class="stats">
+  <div class="stat">
+    <span class="stat-number" data-target="6">0</span>
+    <span class="stat-label">Hives</span>
+  </div>
+  <div class="stat">
+    <span class="stat-number" data-target="240">0</span>
+    <span class="stat-label">Lbs of Honey / Year</span>
+  </div>
+  <div class="stat">
+    <span class="stat-number" data-target="8">0</span>
+    <span class="stat-label">Years Running</span>
+  </div>
+</div>
+    </section>
+    <section id="beekeeper" class="reveal"> 
+  <div class="beekeeper-grid">
+    <img src="images/stockcake.jpg" alt="Prudence, beekeeper at Hollow Creek Apiary">
+    <div>
+      <span class="section-label">meet the beekeeper</span>
+      <h2>Hi, I'm Prudence.</h2>
+      <p>What started as one curious backyard hive turned into a full apiary eight years later. I still check on the bees myself every week — no big operation here, just me, six hives, and a lot of patience.</p>
+      <p>Every jar you get is hand-harvested and bottled right here at Hollow Creek. I like knowing exactly where my honey comes from, and I want you to too.</p>
+    </div>
+  </div>
+</section>
+
+    <section id="honey" class="reveal">
+      <h2>Our Honey</h2>
+      <img src="images/honey.jpg" alt="Jar of golden honey">
+      <div class="filter-bar">
+        <button class="filter-btn" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="light">Light</button>
+        <button class="filter-btn" data-filter="dark">Dark</button>
+      </div>
+
+      <div class="honey-grid">
+        <div class="honey-card" data-category="light">
+          <h3>Wildflower</h3>
+          <p>Mild, floral, and a little different every batch.</p>
+        </div>
+        <div class="honey-card" data-category="dark">
+          <h3>Buckwheat</h3>
+          <p>Bold, almost malty in flavor.</p>
+        </div>
+        <div class="honey-card" data-category="light">
+          <h3>Clover</h3>
+          <p>Clean, sweet, the classic taste.</p>
+        </div>
+      </div>
+    </section>
+<section id="faq" class="reveal">
+  <h2>Frequently Asked Questions</h2>
+
+  <div class="faq-item">
+    <button class="faq-question">Is your honey raw and unfiltered?<span class="faq-icon">+</span></button>
+    <div class="faq-answer">
+      <p>Yes — we never heat-treat or filter our honey. What comes out of the comb is exactly what goes in the jar.</p>
+    </div>
+  </div>
+
+  <div class="faq-item">
+    <button class="faq-question">Do you ship honey?<span class="faq-icon">+</span></button>
+    <div class="faq-answer">
+      <p>Not yet — for now, all honey is sold directly from the farm stand or picked up locally.</p>
+    </div>
+  </div>
+
+  <div class="faq-item">
+    <button class="faq-question">Can I visit the hives?<span class="faq-icon">+</span></button>
+    <div class="faq-answer">
+      <p>Absolutely. Reach out through the contact form below to arrange a hive tour.</p>
+    </div>
+  </div>
+</section>
+    <section id="visit" class="reveal">
+      <h2>Visit the Apiary</h2>
+      <form id="contactForm">
+    <input type="hidden" name="access_key" value="de23ede5-e64e-42b7-8170-f2939a4a9f0d">    
+  <label for="name">Name</label>
+ <input type="text" id="name" name="name">
+  <span class="error" id="nameError"></span>
+
+  <label for="email">Email</label>
+ <input type="email" id="email" name="email">
+  <span class="error" id="emailError"></span>
+
+  <label for="message">Message</label>
+ <textarea id="message" name="message"></textarea>
+  <span class="error" id="messageError"></span>
+
+  <button type="submit">Send Message</button>
+</form>
+    </section>
+<footer>
+  &copy; 2026 Hollow Creek Apiary. Made with care, not pesticides.
+</footer>
+<button id="backToTop">↑</button>
+    <script src="script.js"></script>
+</body>
+</html>
